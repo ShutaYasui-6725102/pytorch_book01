@@ -23,7 +23,7 @@ y = sampleData1[:, 1]  # 体重
 
 # 散布図（加工前）
 plt.scatter(x, y, c='k', s=50)
-plt.xlabel('x: hight (cm)')
+plt.xlabel('x: height (cm)')
 plt.ylabel('y: weght (kg)')
 plt.title('sinntyoutotaijuunosannpuzu(kakoumae)')
 plt.show()
